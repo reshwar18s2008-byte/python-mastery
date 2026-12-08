@@ -3,7 +3,7 @@
 #FROM OUTSIDE THE CLASS. THEY ARE NOT INHERITED BY SUBCLASSES.
 class Person:
     __name="reshwar"
-    
+
     def __hello(self):
         print("hello",self.__name)
     def welcome(self):
